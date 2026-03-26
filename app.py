@@ -3,7 +3,7 @@ from huggingface_hub import InferenceClient
 from PIL import Image
 
 # ----------------- CONFIGURATION -----------------
-HF_TOKEN = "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" 
+HF_TOKEN = "PASTE YOUR TOKEN HERE" 
 
 # 使用 SDK 自动管理模型连接
 client = InferenceClient(
